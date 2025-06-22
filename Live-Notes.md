@@ -1,3 +1,3 @@
 # Brainstorming
 
-* > daf
+* *
