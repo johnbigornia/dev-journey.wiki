@@ -1,4 +1,4 @@
-## Machine specs: 
+# Machine specs: 
 * Operating system: Linux Mint 21.3 Cinnamon
 * Cinnamon version: 6.0.4
 * Linux Kernel: 5.15.0-140-generic
@@ -6,6 +6,6 @@
 * Memory: 15.4GB
 * Storage: 512GB
 
-## Programs used:
+# Programs used:
 * Virtual Machine Manager, (thinking about using KVM or QEMU)
 * VSCode
