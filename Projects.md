@@ -16,4 +16,7 @@ Runescape (not Old School Runescape) is an MMORPG game with a rich history of up
     * Include in game timers.
     * A seperate page for GE related things
         * Will be last to implement, for now get the predecessing features ready. 
+* Technology
+    * Python
+    * DJANGO
  
