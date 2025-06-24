@@ -1,4 +1,4 @@
-# Project 1:
+# Project 1
 
 ## Runescape daily timer:
 
@@ -8,3 +8,12 @@ Runescape (not Old School Runescape) is an MMORPG game with a rich history of up
 
 ### Project planning
 * Proposal: A one stop shop for dailies that modernizes dailyscape. It's a fairly small project and for the most part has the same features as the simple dailyscape site. By no means this is a project to replace it but a project to work on deploying a usable site available to everyone as practice for myself. 
+* Features
+    * A personal profile with customized dailies. 
+    * Ability to import and export profiles.
+    * Dailies will be listed as tiles with information and the ability to write customized notes for personal use. 
+    * Seperate dailies by weeklies and monthlies.
+    * Include in game timers.
+    * A seperate page for GE related things
+        * Will be last to implement, for now get the predecessing features ready. 
+ 
