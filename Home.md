@@ -1,4 +1,4 @@
-Welcome to the linux-journey wiki!
+Welcome to the arch-journey wiki!
 
 
 # Objective
